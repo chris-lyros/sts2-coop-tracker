@@ -4,8 +4,8 @@
 - **Mode:** co-operative, Ascension 10 (every run; only A10 wins count)
 - **Goal:** win with all 25 ordered character combos (who plays what matters; mirrors are a single combo)
 - **Roster (5):** Ironclad, Silent, Defect, Necrobinder, Regent
-- **Progress:** 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 15 / 25 (60%)
-- **Last updated:** 2026-10-27
+- **Progress:** 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ 16 / 25 (64%)
+- **Last updated:** 2026-11-03
 
 ## Combo matrix
 
@@ -13,34 +13,34 @@ Rows = Chris's character, columns = Glenn's character, so Chris-Defect + Glenn-I
 
 | Chris \ Glenn | Ironclad | Silent | Defect | Necrobinder | Regent |
 | ------------- | :------: | :----: | :----: | :---------: | :----: |
-| Ironclad      | ✅ | · | · | ✅ | · |
+| Ironclad      | ✅ | ✅ | · | ✅ | · |
 | Silent        | · | ✅ | · | ✅ | · |
 | Defect        | ✅ | · | ✅ | · | ✅ |
 | Necrobinder   | ✅ | · | ✅ | ✅ | ✅ |
 | Regent        | ✅ | ✅ | ✅ | · | ✅ |
 
-## Combos remaining (10 of 25)
+## Combos remaining (9 of 25)
 
-Same 10 combos read from each side: what Chris still needs when he plays a character, and what Glenn still needs when he plays one. Each side sums to 10.
+Same 9 combos read from each side: what Chris still needs when he plays a character, and what Glenn still needs when he plays one. Each side sums to 9.
 
 | Chris plays | still needs Glenn on | | Glenn plays | still needs Chris on |
 | ----------- | -------------------- | - | ----------- | -------------------- |
-| Ironclad (3) | Silent, Defect, Regent | | Ironclad (1) | Silent |
-| Silent (3) | Ironclad, Defect, Regent | | Silent (3) | Ironclad, Defect, Necrobinder |
+| Ironclad (2) | Defect, Regent | | Ironclad (1) | Silent |
+| Silent (3) | Ironclad, Defect, Regent | | Silent (2) | Defect, Necrobinder |
 | Defect (2) | Silent, Necrobinder | | Defect (2) | Ironclad, Silent |
 | Necrobinder (1) | Silent | | Necrobinder (2) | Defect, Regent |
 | Regent (1) | Necrobinder | | Regent (2) | Ironclad, Silent |
 
 ## Stats
 
-- Wins logged: 15
-- Combos won: 15 / 25
+- Wins logged: 16
+- Combos won: 16 / 25
 - Per-character wins by player (a mirror win counts once for each player):
 
 | Character   | Chris | Glenn | Total |
 | ----------- | ----- | ----- | ----- |
-| Ironclad    | 2     | 4     | 6     |
-| Silent      | 2     | 2     | 4     |
+| Ironclad    | 3     | 4     | 7     |
+| Silent      | 2     | 3     | 5     |
 | Defect      | 3     | 3     | 6     |
 | Necrobinder | 4     | 3     | 7     |
 | Regent      | 4     | 3     | 7     |
@@ -66,8 +66,152 @@ Date is the day the run was finished. Run time is the game's own clock where the
 | 13 | 2026-09-08 | Regent | Silent | 1h42m | same sitting as #12, finished just after midnight |
 | 14 | 2026-10-05 | Necrobinder | Defect | 1h38m | second attempt at this combo; the first ended on floor 10 on 2026-10-01 |
 | 15 | 2026-10-27 | Silent | Necrobinder | 3h05m | second attempt at this combo; the first ended on floor 43 on 2026-10-07 |
+| 16 | 2026-11-02 | Ironclad | Silent | 1h46m | |
 
 ## Run details
+
+<details>
+<summary><b>#16 · 2026-11-02 · Chris Ironclad + Glenn Silent · 1h46m · seed 4AA5M2US065R</b></summary>
+
+| Act | Elites (in order) | Boss |
+| - | - | - |
+| 1. Overgrowth | Phrog Parasite + Wriggler, Byrdonis | Vantom |
+| 2. Hive | Decimillipede, Infested Prism | The Insatiable |
+| 3. Glory | Flail Knight + Spectral Knight + Magi Knight | Test Subject → Torch Head Amalgam + Queen |
+
+| | Chris (Ironclad) | Glenn (Silent) |
+| - | - | - |
+| End HP | 72 / 80 | 68 / 80 |
+| Damage taken / healed | 311 / 383 | 150 / 218 |
+| Gold spent | 727 | 150 |
+| Card rewards: picked / skipped | 16 / 8 | 14 / 10 |
+| Cards removed | 2 | 4 |
+| Deck size / relics | 28 / 17 | 26 / 18 |
+| Badges | C-c-c-Combo, Damage Leader, Elite Hunter, Team Player | Debuffer, Elite Hunter, Doctor, Flawless |
+
+<details>
+<summary><b>Chris's Ironclad</b>: 28 cards, 17 relics, floor by floor</summary>
+
+🗿 Ancient · ⚔️ enemy · 💀 elite · ❓ unknown · 🔥 rest site · 💰 shop · 🎁 treasure · 👑 boss
+
+| Floor | HP | Card | Effect | | Relic | Effect |
+| - | - | - | - | - | - | - |
+| start | | Ascender's Bane | starter cards | | Burning Blood | starter relic |
+| 1 🗿 | 64/80 | Midnight+ | Deal X damage. Costs 1 less 1 energy for each card Exhausted this combat by ANYONE. | | New Leaf | Upon pickup, Transform X cards. |
+| 2 ⚔️ | 51/80 | Burning Pact+ | Exhaust 1 card. Draw X cards. | |  |  |
+| 3 ⚔️ | 48/80 | Tremble | Apply X Vulnerable. | |  |  |
+| 4 ❓ | 50/80 | Demonic Shield | Lose X HP. Give another player Block equal to your Block. | |  |  |
+| 5 ❓ | 32/80 |  |  | |  |  |
+| 6 ⚔️ | 24/80 | Howl from Beyond | Deal X damage to ALL enemies. At the end of your turn, if this is in your Exhaust Pile, play it. | |  |  |
+| 7 ❓ | 19/80 | Purity+ | Exhaust up to X cards in your Hand. | |  |  |
+| 8 🔥 | 43/80 |  |  | |  |  |
+| 9 🎁 | 43/80 |  |  | | White Beast Statue | Potions always appear in combat rewards. |
+| 10 💀 Phrog Parasite + Wriggler | 29/80 | Havoc | Play the top card of your Draw Pile and Exhaust it. | | Lantern | Start each combat with an additional energy. |
+| 11 ⚔️ | 21/80 | Headbutt+ | Deal X damage. Put a card from your Discard Pile on top of your Draw Pile. | |  |  |
+| 12 🔥 | 45/80 |  |  | |  |  |
+| 13 ❓ | 35/80 | Drum of Battle | Draw X cards. When this card is Exhausted, gain energy. | |  |  |
+| 14 💀 Byrdonis | 33/80 | Stoke+ | Exhaust your Hand. Add 1 random card into your Hand for each card Exhausted. | | Whetstone | Upon pickup, Upgrade X random Attacks. |
+| 15 🔥 | 33/80 |  |  | |  |  |
+| 16 👑 Vantom | 16/80 | Stoke+ | Exhaust your Hand. Add 1 random card into your Hand for each card Exhausted. | |  |  |
+| 17 🗿 | 67/80 | Demonic Shield | Lose X HP. Give another player Block equal to your Block. | | Pandora's Box | Transform ALL Strikes and Defends. |
+|  |  | Drum of Battle+ | Draw X cards. When this card is Exhausted, gain energy. | |  |  |
+|  |  | Feel No Pain+ | Whenever a card is Exhausted, gain X Block. | |  |  |
+|  |  | Fiend Fire | Exhaust your Hand. Deal X damage for each card Exhausted. | |  |  |
+|  |  | Havoc | Play the top card of your Draw Pile and Exhaust it. | |  |  |
+|  |  | Stoke+ | Exhaust your Hand. Add 1 random card into your Hand for each card Exhausted. | |  |  |
+| 18 ⚔️ | 52/80 |  |  | |  |  |
+| 19 ❓ | 34/80 |  |  | | Pollinous Core | Every X turns, draw X additional cards. |
+| 20 ❓ | 34/80 |  |  | | Tea of Discourtesy | At the start of the next combat, shuffle X Dazed into your Draw Pile. |
+| 21 ⚔️ | 32/80 |  |  | |  |  |
+| 22 💰 | 32/80 | Master of Strategy | Draw X cards. | | Regal Pillow | Whenever you Rest, heal an additional X HP. |
+| 23 ❓ | 32/80 | Vicious+ | Whenever you apply Vulnerable, draw X cards. | |  |  |
+| 24 🎁 | 32/80 |  |  | | Orichalcum | If you end your turn without Block, gain X Block. |
+| 25 🔥 | 71/80 |  |  | |  |  |
+| 26 💀 Decimillipede | 66/80 | Taunt+ | Gain X Block. Apply X Vulnerable. | | Book of Five Rings | Every X cards you add to your Deck, heal X HP. |
+| 27 🔥 | 80/80 |  |  | |  |  |
+| 28 ⚔️ | 80/80 |  |  | |  |  |
+| 29 💀 Infested Prism | 76/80 | Drum of Battle | Draw X cards. When this card is Exhausted, gain energy. | | Bronze Scales | Start each combat with X Thorns. |
+| 30 🔥 | 80/80 |  |  | |  |  |
+| 31 👑 The Insatiable | 26/80 | Thrash | Deal X damage twice. Exhaust a random Attack in your Hand and add its damage to this card. | |  |  |
+| 32 🗿 | 69/80 |  |  | | Choices Paradox | At the start of each combat, add 1 of X random cards into your Hand. Add Retain to the chosen card. |
+| 33 ⚔️ | 71/80 |  |  | |  |  |
+| 34 ⚔️ | 76/80 |  |  | |  |  |
+| 35 ⚔️ | 79/80 | Taunt+ | Gain X Block. Apply X Vulnerable. | |  |  |
+| 36 💰 | 80/80 | Stampede+ | At the end of your turn, X random Attacks in your Hand are played against random enemies. | | Orrery | Upon pickup, gain X card rewards. |
+|  |  | Vicious+ | Whenever you apply Vulnerable, draw X cards. | |  |  |
+| 37 ⚔️ | 80/80 | Forgotten Ritual+ | Gain energy. | |  |  |
+| 38 🎁 | 80/80 |  |  | | Bag of Preparation | At the start of each combat, draw X additional cards. |
+| 39 ❓ | 80/80 |  |  | | Forgotten Soul | Whenever you Exhaust a card, deal X damage to a random enemy. |
+| 40 🔥 | 80/80 |  |  | |  |  |
+| 41 💀 Flail Knight + Spectral Knight + Magi Knight | 80/80 |  |  | | War Paint | Upon pickup, Upgrade X random Skills. |
+| 42 💰 | 80/80 |  |  | |  |  |
+| 43 ❓ | 80/80 | Cruelty | Vulnerable enemies take an additional X% damage. | |  |  |
+| 44 🔥 | 80/80 |  |  | |  |  |
+| 45 👑 Test Subject | 72/80 |  |  | |  |  |
+| 46 👑 Torch Head Amalgam + Queen | 72/80 |  |  | |  |  |
+
+</details>
+
+<details>
+<summary><b>Glenn's Silent</b>: 26 cards, 18 relics, floor by floor</summary>
+
+🗿 Ancient · ⚔️ enemy · 💀 elite · ❓ unknown · 🔥 rest site · 💰 shop · 🎁 treasure · 👑 boss
+
+| Floor | HP | Card | Effect | | Relic | Effect |
+| - | - | - | - | - | - | - |
+| start | | Ascender's Bane, Defend ×5, Neutralize+, Survivor | starter cards | | Ring of the Snake | starter relic |
+| 1 🗿 | 40/70 |  |  | | Precarious Shears | Upon pickup, remove X cards from your Deck and lose X HP. |
+| 2 ⚔️ | 39/70 | Blade Dance | Add X Shivs into your Hand. | |  |  |
+| 3 ⚔️ | 39/70 | Blade Dance | Add X Shivs into your Hand. | |  |  |
+| 4 ❓ | 39/70 |  |  | |  |  |
+| 5 ❓ | 21/70 |  |  | |  |  |
+| 6 ⚔️ | 17/70 | Bouncing Flask+ | Apply X Poison to a random enemy X times. | |  |  |
+| 7 ❓ | 17/70 | Phantom Blades | Shivs gain Retain. The first Shiv you play each turn deals X additional damage. | |  |  |
+| 8 🔥 | 38/70 |  |  | |  |  |
+| 9 🎁 | 38/70 |  |  | | Captain's Wheel | At the start of your 3rd turn, gain X Block. |
+| 10 💀 Phrog Parasite + Wriggler | 32/70 | Afterimage+ | Whenever you play a card, gain X Block. | | Helical Dart | Whenever you play a Shiv, gain X Dexterity this turn. |
+| 11 ⚔️ | 32/70 |  |  | |  |  |
+| 12 🔥 | 32/70 |  |  | |  |  |
+| 13 ❓ | 23/70 | Leading Strike | Deal X damage. Add X Shivs into your Hand. | |  |  |
+| 14 💀 Byrdonis | 13/70 | Deflect | Gain X Block. | | Lantern | Start each combat with an additional energy. |
+| 15 🔥 | 34/70 |  |  | |  |  |
+| 16 👑 Vantom | 23/70 | Envenom+ | Whenever an Attack deals unblocked damage, apply X Poison. | |  |  |
+| 17 🗿 | 60/70 | Dagger Spray+ | Deal X damage to ALL enemies twice. | | Astrolabe | Upon pickup, Transform X cards, then Upgrade them. |
+| 18 ⚔️ | 47/70 | Expose | Remove all Artifact and Block from the enemy. Apply X Vulnerable. | |  |  |
+| 19 ❓ | 29/70 |  |  | | Pollinous Core | Every X turns, draw X additional cards. |
+| 20 ❓ | 29/70 |  |  | | Bone Tea | At the start of the next X combats, Upgrade your starting hand. |
+| 21 ⚔️ | 28/70 | Mirage+ | Gain Block equal to Poison on ALL enemies. | |  |  |
+|  |  | Noxious Fumes+ | At the start of your turn, apply X Poison to ALL enemies. | |  |  |
+| 22 💰 | 28/70 |  |  | | Miniature Tent | You may choose any number of options at Rest Sites. |
+|  |  |  |  | | Pendulum | Every X turns, draw X cards. |
+| 23 ❓ | 28/70 | Accuracy | Shivs deal X additional damage. | |  |  |
+| 24 🎁 | 28/70 |  |  | | Festive Popper | At the start of each combat, deal X damage to ALL enemies. |
+| 25 🔥 | 49/70 |  |  | |  |  |
+| 26 💀 Decimillipede | 49/70 | Accuracy | Shivs deal X additional damage. | | Sparkling Rouge | At the start of your 3rd turn, gain X Strength and X Dexterity. |
+| 27 🔥 | 70/70 |  |  | |  |  |
+| 28 ⚔️ | 68/70 |  |  | |  |  |
+| 29 💀 Infested Prism | 65/70 |  |  | | Snecko Skull | Whenever you apply Poison, apply an additional X Poison. |
+| 30 🔥 | 70/70 |  |  | |  |  |
+| 31 👑 The Insatiable | 56/70 | Blade of Ink+ | Add X Inky Shivs into your Hand. | |  |  |
+| 32 🗿 | 67/70 |  |  | | Jeweled Mask | At the start of each combat, put a random Power from your Draw Pile into your Hand. It's free to play this combat. |
+| 33 ⚔️ | 67/70 | Sidestep+ | Next turn, gain energy. | |  |  |
+| 34 ⚔️ | 67/70 | Blade Dance+ | Add X Shivs into your Hand. | |  |  |
+| 35 ⚔️ | 67/70 |  |  | |  |  |
+| 36 💰 | 67/70 |  |  | | Royal Stamp | Upon pickup, choose an Attack or Skill in your Deck to Enchant with X. |
+| 37 ⚔️ | 67/70 |  |  | |  |  |
+| 38 🎁 | 77/80 |  |  | | Pear | Upon pickup, raise your Max HP by X. |
+| 39 ❓ | 77/80 |  |  | | Forgotten Soul | Whenever you Exhaust a card, deal X damage to a random enemy. |
+| 40 🔥 | 80/80 |  |  | |  |  |
+| 41 💀 Flail Knight + Spectral Knight + Magi Knight | 68/80 |  |  | | Ice Cream | Energy is now conserved between turns. |
+| 42 💰 | 68/80 |  |  | |  |  |
+| 43 ❓ | 68/80 | Assassinate | Deal X damage. Apply X Vulnerable. | |  |  |
+| 44 🔥 | 80/80 |  |  | |  |  |
+| 45 👑 Test Subject | 68/80 |  |  | |  |  |
+| 46 👑 Torch Head Amalgam + Queen | 68/80 |  |  | |  |  |
+
+</details>
+
+</details>
 
 <details>
 <summary><b>#15 · 2026-10-27 · Chris Silent + Glenn Necrobinder · 3h05m · seed U7J3B2D31JS0</b></summary>
