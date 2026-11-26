@@ -2,39 +2,41 @@
 
 - **Players:** Chris + Glenn
 - **Mode:** co-operative, Ascension 10 (every run; only A10 wins count)
-- **Goal:** win with all 25 ordered character combos (who plays what matters; mirrors are a single combo)
-- **Roster (5):** Ironclad, Silent, Defect, Necrobinder, Regent
-- **Progress:** 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ 16 / 25 (64%)
-- **Last updated:** 2026-11-03
+- **Goal:** win with all 36 ordered character combos (who plays what matters; mirrors are a single combo)
+- **Roster (6):** Ironclad, Silent, Defect, Necrobinder, Regent, Fool
+- **Progress:** 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 17 / 36 (47%)
+- **Last updated:** 2026-11-26
 
 ## Combo matrix
 
 Rows = Chris's character, columns = Glenn's character, so Chris-Defect + Glenn-Ironclad is a different combo from Chris-Ironclad + Glenn-Defect. ✅ = won, · = not yet (a repeat win shows as ✅×2).
 
-| Chris \ Glenn | Ironclad | Silent | Defect | Necrobinder | Regent |
-| ------------- | :------: | :----: | :----: | :---------: | :----: |
-| Ironclad      | ✅ | ✅ | · | ✅ | · |
-| Silent        | · | ✅ | · | ✅ | · |
-| Defect        | ✅ | · | ✅ | · | ✅ |
-| Necrobinder   | ✅ | · | ✅ | ✅ | ✅ |
-| Regent        | ✅ | ✅ | ✅ | · | ✅ |
+| Chris \ Glenn | Ironclad | Silent | Defect | Necrobinder | Regent | Fool |
+| ------------- | :------: | :----: | :----: | :---------: | :----: | :--: |
+| Ironclad      | ✅ | ✅ | · | ✅ | · | · |
+| Silent        | · | ✅ | · | ✅ | · | · |
+| Defect        | ✅ | · | ✅ | · | ✅ | · |
+| Necrobinder   | ✅ | · | ✅ | ✅ | ✅ | · |
+| Regent        | ✅ | ✅ | ✅ | · | ✅ | · |
+| Fool          | · | · | · | · | · | ✅ |
 
-## Combos remaining (9 of 25)
+## Combos remaining (19 of 36)
 
-Same 9 combos read from each side: what Chris still needs when he plays a character, and what Glenn still needs when he plays one. Each side sums to 9.
+Same 19 combos read from each side: what Chris still needs when he plays a character, and what Glenn still needs when he plays one. Each side sums to 19.
 
 | Chris plays | still needs Glenn on | | Glenn plays | still needs Chris on |
 | ----------- | -------------------- | - | ----------- | -------------------- |
-| Ironclad (2) | Defect, Regent | | Ironclad (1) | Silent |
-| Silent (3) | Ironclad, Defect, Regent | | Silent (2) | Defect, Necrobinder |
-| Defect (2) | Silent, Necrobinder | | Defect (2) | Ironclad, Silent |
-| Necrobinder (1) | Silent | | Necrobinder (2) | Defect, Regent |
-| Regent (1) | Necrobinder | | Regent (2) | Ironclad, Silent |
+| Ironclad (3) | Defect, Regent, Fool | | Ironclad (2) | Silent, Fool |
+| Silent (4) | Ironclad, Defect, Regent, Fool | | Silent (3) | Defect, Necrobinder, Fool |
+| Defect (3) | Silent, Necrobinder, Fool | | Defect (3) | Ironclad, Silent, Fool |
+| Necrobinder (2) | Silent, Fool | | Necrobinder (3) | Defect, Regent, Fool |
+| Regent (2) | Necrobinder, Fool | | Regent (3) | Ironclad, Silent, Fool |
+| Fool (5) | Ironclad, Silent, Defect, Necrobinder, Regent | | Fool (5) | Ironclad, Silent, Defect, Necrobinder, Regent |
 
 ## Stats
 
-- Wins logged: 16
-- Combos won: 16 / 25
+- Wins logged: 17
+- Combos won: 17 / 36
 - Per-character wins by player (a mirror win counts once for each player):
 
 | Character   | Chris | Glenn | Total |
@@ -44,6 +46,7 @@ Same 9 combos read from each side: what Chris still needs when he plays a charac
 | Defect      | 3     | 3     | 6     |
 | Necrobinder | 4     | 3     | 7     |
 | Regent      | 4     | 3     | 7     |
+| Fool        | 1     | 1     | 2     |
 
 ## Win log (source of truth)
 
@@ -67,8 +70,154 @@ Date is the day the run was finished. Run time is the game's own clock where the
 | 14 | 2026-10-05 | Necrobinder | Defect | 1h38m | second attempt at this combo; the first ended on floor 10 on 2026-10-01 |
 | 15 | 2026-10-27 | Silent | Necrobinder | 3h05m | second attempt at this combo; the first ended on floor 43 on 2026-10-07 |
 | 16 | 2026-11-02 | Ironclad | Silent | 1h46m | |
+| 17 | 2026-11-26 | Fool | Fool | 2h16m | first Fool win; third attempt at this combo, the first two both ended on floor 28 on 2026-11-15 |
 
 ## Run details
+
+<details>
+<summary><b>#17 · 2026-11-26 · Chris Fool + Glenn Fool · 2h16m · seed 29T7W3A27GNE</b></summary>
+
+| Act | Elites (in order) | Boss |
+| - | - | - |
+| 1. Overgrowth | Phrog Parasite + Wriggler, Byrdonis, Bygone Effigy | Vantom |
+| 2. Hive | Infested Prism, Decimillipede | The Insatiable |
+| 3. Glory | Soul Nexus, Flail Knight + Spectral Knight + Magi Knight | Torch Head Amalgam + Queen → Aeonglass |
+
+| | Chris (Fool) | Glenn (Fool) |
+| - | - | - |
+| End HP | 61 / 77 | 26 / 65 |
+| Damage taken / healed | 247 / 308 | 296 / 322 |
+| Gold spent | 1119 | 784 |
+| Card rewards: picked / skipped | 15 / 6 | 15 / 6 |
+| Cards removed | 3 | 8 |
+| Deck size / relics | 25 / 23 | 26 / 17 |
+| Badges | Damage Leader, Elite Killer | Debuffer, Elite Killer |
+
+<details>
+<summary><b>Chris's Fool</b>: 25 cards, 23 relics, floor by floor</summary>
+
+🗿 Ancient · ⚔️ enemy · 💀 elite · ❓ unknown · 🔥 rest site · 💰 shop · 🎁 treasure · 👑 boss
+
+| Floor | HP | Card | Effect | | Relic | Effect |
+| - | - | - | - | - | - | - |
+| start | | Ascender's Bane, Defend ×4, Foolish Shot, Strike | starter cards | | Song Bow | starter relic |
+| 1 🗿 | 61/77 | Greed |  | | Cursed Pearl | Upon pickup, receive Greed. Gain X Gold. |
+| 2 ⚔️ | 58/77 | Cho Ki | Gain X Block. Regain any spent Stretch. | |  |  |
+| 3 ❓ | 49/77 | Coda+ | Deal X damage. Costs 2 less 1 energy for each Melody you have. | |  |  |
+| 4 ❓ | 49/77 |  |  | |  |  |
+| 5 ⚔️ | 45/77 | Serrated Arrows+ | Impaled enemies take X% more damage from your Attacks. | |  |  |
+| 6 🔥 | 45/77 |  |  | |  |  |
+| 7 💀 Phrog Parasite + Wriggler | 44/77 | Ki Rest+ | Next turn, gain energy. If you have a Wah Melody or Cho Melody, Retain your Hand this turn. | | Candelabra | At the start of your 2nd turn, gain energy. |
+| 8 🔥 | 67/77 |  |  | |  |  |
+| 9 🎁 | 67/77 |  |  | | Strike Dummy | Cards containing “Strike” deal X additional damage. |
+| 10 💀 Byrdonis | 37/77 | Serrated Arrows+ | Impaled enemies take X% more damage from your Attacks. | | Tiny Mailbox | Whenever you Rest, procure 2 random Potions. |
+| 11 🔥 | 60/77 |  |  | |  |  |
+| 12 💀 Bygone Effigy | 60/77 | Ki Hop+ | Deal X damage. If the enemy is Impaled, draw X cards. | | Bronze Scales | Start each combat with X Thorns. |
+| 13 ❓ | 52/77 |  |  | |  |  |
+| 14 💰 | 52/77 | Cho Ki+ | Gain X Block. Regain any spent Stretch. | | Membership Card | X% discount on all products! |
+|  |  |  |  | | Book of Five Rings | Every X cards you add to your Deck, heal X HP. |
+|  |  |  |  | | Gremlin Horn | Whenever an enemy dies, gain energy and draw X cards. |
+| 15 🔥 | 52/77 |  |  | |  |  |
+| 16 👑 Vantom | 18/77 | Wah Symphony+ | Deal X damage to ALL enemies. Deals X additional damage for ALL your cards containing “Cho” or “Ki”. | |  |  |
+| 17 🗿 | 65/77 |  |  | | Pael's Claw | Upon pickup, Enchant all Defends with X. |
+| 18 ⚔️ | 54/77 | Cho Ready | Gain X Block. Gain X Aim. | |  |  |
+| 19 ❓ | 54/77 |  |  | |  |  |
+| 20 ❓ | 44/77 |  |  | |  |  |
+| 21 ⚔️ | 41/77 | Deep Stretch | Gain X Stretch. Draw X cards. | |  |  |
+| 22 ⚔️ | 41/77 |  |  | |  |  |
+| 23 🔥 | 41/77 |  |  | |  |  |
+| 24 🎁 | 41/77 |  |  | | Lasting Candy | Every other combat, your card rewards gain an additional Power. |
+| 25 💀 Infested Prism | 52/77 | Cho Firm+ | Gain X Block. If you have an Arrow, gain Block an additional time. | | Ocarina | At the start of each combat, add a random “Wah”, “Cho”, or “Ki” card into your Hand. |
+| 26 🔥 | 52/77 |  |  | |  |  |
+| 27 ⚔️ | 52/77 | Quiver | Gain X additional Arrows. | |  |  |
+| 28 💀 Decimillipede | 34/77 |  |  | | Chandelier | At the start of your 3rd turn, gain energy. |
+| 29 💰 | 34/77 |  |  | | Toolbox | At the start of each combat, choose 1 of X random Colorless cards and add the chosen card into your Hand. |
+|  |  |  |  | | Centennial Puzzle | The first time you lose HP each combat, draw X cards. |
+| 30 🔥 | 57/77 |  |  | |  |  |
+| 31 👑 The Insatiable | 39/77 | Mythic Form | At the start of your turn, add a random Tarot card into your Hand. | |  |  |
+| 32 🗿 | 69/77 |  |  | | Beautiful Bracelet | Upon pickup, Enchant X random cards in your Deck with Swift 2. |
+| 33 ⚔️ | 54/77 | Ki Whip+ | Deal X damage. Next turn, gain energy. | |  |  |
+| 34 ❓ | 48/77 |  |  | |  |  |
+| 35 ❓ | 48/77 | Hidden Roots | At the start of your turn, gain X Stretch. | |  |  |
+| 36 ❓ | 37/77 |  |  | | Vajra | Start each combat with X Strength. |
+| 37 ❓ | 22/77 |  |  | | Fragrant Mushroom | Upon pickup, lose X HP and Upgrade X random cards. |
+| 38 🎁 | 22/77 |  |  | | Bag of Preparation | At the start of each combat, draw X additional cards. |
+| 39 💀 Soul Nexus | 35/77 | Wah Ki | Deal X damage X times. Put a card from your Discard Pile on top of your Draw Pile. | | Kusarigama | Every time you play X Attacks in a single turn, deal X damage to a random enemy. |
+| 40 ⚔️ | 35/77 | Song Path | Whenever you gain a Cho Melody, gain X Block. | |  |  |
+| 41 🔥 | 58/77 |  |  | |  |  |
+| 42 💀 Flail Knight + Spectral Knight + Magi Knight | 47/77 |  |  | | Whittling Knife | Whenever you shuffle your Draw Pile, gain X Aim. |
+| 43 💰 | 47/77 |  |  | | Permafrost | The first time you play a Power each combat, gain X Block. |
+|  |  |  |  | | Burning Sticks | The first time each combat you Exhaust a Skill, add a copy of it into your Hand. |
+| 44 🔥 | 70/77 |  |  | |  |  |
+| 45 👑 Torch Head Amalgam + Queen | 71/77 |  |  | |  |  |
+| 46 👑 Aeonglass | 61/77 |  |  | |  |  |
+
+</details>
+
+<details>
+<summary><b>Glenn's Fool</b>: 26 cards, 17 relics, floor by floor</summary>
+
+🗿 Ancient · ⚔️ enemy · 💀 elite · ❓ unknown · 🔥 rest site · 💰 shop · 🎁 treasure · 👑 boss
+
+| Floor | HP | Card | Effect | | Relic | Effect |
+| - | - | - | - | - | - | - |
+| start | | Ascender's Bane, Defend ×2, Defend+, Foolish Shot | starter cards | | Song Bow | starter relic |
+| 1 🗿 | 61/65 | Wah Cho Ki+ | Deal X damage. Gain X Block. Draw X cards. | | Leafy Poultice | Upon pickup, Transform 1 of your Strikes and 1 of your Defends and lose X Max HP. |
+| 2 ⚔️ | 51/65 |  |  | |  |  |
+| 3 ❓ | 42/65 | Whistling Arrows | Gain X Block. Whenever you Shoot an Arrow, return this to your Hand from the Discard Pile. | |  |  |
+| 4 ❓ | 42/65 |  |  | |  |  |
+| 5 ⚔️ | 37/65 | Deep Stretch | Gain X Stretch. Draw X cards. | |  |  |
+| 6 🔥 | 37/65 |  |  | |  |  |
+| 7 💀 Phrog Parasite + Wriggler | 29/65 |  |  | | Petrified Toad | At the start of each combat, procure a Potion-Shaped Rock. |
+| 8 🔥 | 48/65 |  |  | |  |  |
+| 9 🎁 | 48/65 |  |  | | Potion Belt | Upon pickup, gain X potion slots. |
+| 10 💀 Byrdonis | 33/65 | Cho Ready | Gain X Block. Gain X Aim. | | Centennial Puzzle | The first time you lose HP each combat, draw X cards. |
+| 11 🔥 | 52/65 |  |  | |  |  |
+| 12 💀 Bygone Effigy | 52/65 | Ki Whip | Deal X damage. Next turn, gain energy. | | Meal Ticket | Whenever you enter a shop room, heal X HP. |
+| 13 ❓ | 44/65 |  |  | |  |  |
+| 14 💰 | 59/65 | Prowess+ | Gain X Strength. Gain X Dexterity. | |  |  |
+|  |  | Wah Cho+ | Gain X Block. Deal X damage. | |  |  |
+| 15 🔥 | 59/65 |  |  | |  |  |
+| 16 👑 Vantom | 46/65 |  |  | |  |  |
+| 17 🗿 | 61/65 |  |  | | Pael's Tooth | Upon pickup, remove X cards from your Deck. After each combat, randomly add 1 back Upgraded.X |
+| 18 ⚔️ | 50/65 | Archery+ | At the start of your turn, gain X Aim. | |  |  |
+|  |  | Hidden Roots+ | At the start of your turn, gain X Stretch. | |  |  |
+| 19 ❓ | 50/65 |  |  | |  |  |
+| 20 ❓ | 40/65 |  |  | |  |  |
+| 21 ⚔️ | 38/65 | Punch of Joy+ | Deal X damage. Transform X random Sadness in your Hand into Joy. | |  |  |
+|  |  | Wrest+ | If the enemy is Impaled, Dislodge and draw X cards. | |  |  |
+| 22 ⚔️ | 38/65 | Hobbling Shot+ | Shoot an Arrow to deal X damage and apply X Weak and Vulnerable. | |  |  |
+|  |  | Wah Ki | Deal X damage X times. Put a card from your Discard Pile on top of your Draw Pile. | |  |  |
+| 23 🔥 | 38/65 |  |  | |  |  |
+| 24 🎁 | 38/65 |  |  | | Bag of Marbles | At the start of each combat, apply X Vulnerable to ALL enemies. |
+| 25 💀 Infested Prism | 27/65 | Harmonic Shield | Gain X Block. Gain X additional Block for each Melody you have. | | Bronze Scales | Start each combat with X Thorns. |
+|  |  | Yah!+ | The first time you Dislodge an Arrow each turn, gain energy. | |  |  |
+| 26 🔥 | 46/65 |  |  | |  |  |
+| 27 ⚔️ | 41/65 | Compost | Whenever an enemy dies, ALL players gain energy. | |  |  |
+|  |  | Serrated Arrows+ | Impaled enemies take X% more damage from your Attacks. | |  |  |
+| 28 💀 Decimillipede | 16/65 | Simpleton | At the end of your turn, play theX least expensive cards in your Hand. | | Regal Pillow | Whenever you Rest, heal an additional X HP. |
+| 29 💰 | 31/65 |  |  | |  |  |
+| 30 🔥 | 65/65 |  |  | |  |  |
+| 31 👑 The Insatiable | 19/65 | Bounce | Gain X Stretch. At the start of your next turn, return this to your Hand. | |  |  |
+| 32 🗿 | 55/65 |  |  | | Delicate Frond | At the start of each combat, fill all empty potion slots with random Potions. |
+| 33 ⚔️ | 54/65 | Rummage+ | Draw X cards. Add a Sadness into your Hand. | |  |  |
+| 34 ❓ | 48/65 |  |  | |  |  |
+| 35 ❓ | 29/65 |  |  | |  |  |
+| 36 ❓ | 18/65 |  |  | | Juzu Bracelet | Regular enemy combats are no longer encountered in ? rooms. |
+| 37 ❓ | 3/65 |  |  | | Fragrant Mushroom | Upon pickup, lose X HP and Upgrade X random cards. |
+| 38 🎁 | 3/65 |  |  | | Sparkling Rouge | At the start of your 3rd turn, gain X Strength and X Dexterity. |
+| 39 💀 Soul Nexus | 24/65 |  |  | | Happy Flower | Every X turns, gain energy. |
+| 40 ⚔️ | 16/65 |  |  | |  |  |
+| 41 🔥 | 50/65 |  |  | |  |  |
+| 42 💀 Flail Knight + Spectral Knight + Magi Knight | 34/65 | Whistling Arrows+ | Gain X Block. Whenever you Shoot an Arrow, return this to your Hand from the Discard Pile. | | Captain's Wheel | At the start of your 3rd turn, gain X Block. |
+| 43 💰 | 49/65 |  |  | | Punch Dagger | Upon pickup, Enchant an Attack with Momentum X. |
+| 44 🔥 | 65/65 |  |  | |  |  |
+| 45 👑 Torch Head Amalgam + Queen | 59/65 |  |  | |  |  |
+| 46 👑 Aeonglass | 26/65 |  |  | |  |  |
+
+</details>
+
+</details>
 
 <details>
 <summary><b>#16 · 2026-11-02 · Chris Ironclad + Glenn Silent · 1h46m · seed 4AA5M2US065R</b></summary>
