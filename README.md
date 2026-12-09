@@ -4,8 +4,8 @@
 - **Mode:** co-operative, Ascension 10 (every run; only A10 wins count)
 - **Goal:** win with all 36 ordered character combos (who plays what matters; mirrors are a single combo)
 - **Roster (6):** Ironclad, Silent, Defect, Necrobinder, Regent, Fool
-- **Progress:** 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 17 / 36 (47%)
-- **Last updated:** 2026-11-26
+- **Progress:** 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ 18 / 36 (50%)
+- **Last updated:** 2026-12-09
 
 ## Combo matrix
 
@@ -18,11 +18,11 @@ Rows = Chris's character, columns = Glenn's character, so Chris-Defect + Glenn-I
 | Defect        | ✅ | · | ✅ | · | ✅ | · |
 | Necrobinder   | ✅ | · | ✅ | ✅ | ✅ | · |
 | Regent        | ✅ | ✅ | ✅ | · | ✅ | · |
-| Fool          | · | · | · | · | · | ✅ |
+| Fool          | · | · | · | · | ✅ | ✅ |
 
-## Combos remaining (19 of 36)
+## Combos remaining (18 of 36)
 
-Same 19 combos read from each side: what Chris still needs when he plays a character, and what Glenn still needs when he plays one. Each side sums to 19.
+Same 18 combos read from each side: what Chris still needs when he plays a character, and what Glenn still needs when he plays one. Each side sums to 18.
 
 | Chris plays | still needs Glenn on | | Glenn plays | still needs Chris on |
 | ----------- | -------------------- | - | ----------- | -------------------- |
@@ -30,13 +30,13 @@ Same 19 combos read from each side: what Chris still needs when he plays a chara
 | Silent (4) | Ironclad, Defect, Regent, Fool | | Silent (3) | Defect, Necrobinder, Fool |
 | Defect (3) | Silent, Necrobinder, Fool | | Defect (3) | Ironclad, Silent, Fool |
 | Necrobinder (2) | Silent, Fool | | Necrobinder (3) | Defect, Regent, Fool |
-| Regent (2) | Necrobinder, Fool | | Regent (3) | Ironclad, Silent, Fool |
-| Fool (5) | Ironclad, Silent, Defect, Necrobinder, Regent | | Fool (5) | Ironclad, Silent, Defect, Necrobinder, Regent |
+| Regent (2) | Necrobinder, Fool | | Regent (2) | Ironclad, Silent |
+| Fool (4) | Ironclad, Silent, Defect, Necrobinder | | Fool (5) | Ironclad, Silent, Defect, Necrobinder, Regent |
 
 ## Stats
 
-- Wins logged: 17
-- Combos won: 17 / 36
+- Wins logged: 18
+- Combos won: 18 / 36
 - Per-character wins by player (a mirror win counts once for each player):
 
 | Character   | Chris | Glenn | Total |
@@ -45,8 +45,8 @@ Same 19 combos read from each side: what Chris still needs when he plays a chara
 | Silent      | 2     | 3     | 5     |
 | Defect      | 3     | 3     | 6     |
 | Necrobinder | 4     | 3     | 7     |
-| Regent      | 4     | 3     | 7     |
-| Fool        | 1     | 1     | 2     |
+| Regent      | 4     | 4     | 8     |
+| Fool        | 2     | 1     | 3     |
 
 ## Win log (source of truth)
 
@@ -71,8 +71,159 @@ Date is the day the run was finished. Run time is the game's own clock where the
 | 15 | 2026-10-27 | Silent | Necrobinder | 3h05m | second attempt at this combo; the first ended on floor 43 on 2026-10-07 |
 | 16 | 2026-11-02 | Ironclad | Silent | 1h46m | |
 | 17 | 2026-11-26 | Fool | Fool | 2h16m | first Fool win; third attempt at this combo, the first two both ended on floor 28 on 2026-11-15 |
+| 18 | 2026-12-09 | Fool | Regent | 2h08m | Chris finished on 1 HP |
 
 ## Run details
+
+<details>
+<summary><b>#18 · 2026-12-09 · Chris Fool + Glenn Regent · 2h08m · seed LCM17RYPQ0QB</b></summary>
+
+| Act | Elites (in order) | Boss |
+| - | - | - |
+| 1. Underdocks | Phantasmal Gardener, Skulking Colony | Soul Fysh |
+| 2. Hive | Decimillipede, Infested Prism | The Insatiable |
+| 3. Glory | Mecha Knight | Test Subject → Aeonglass |
+
+| | Chris (Fool) | Glenn (Regent) |
+| - | - | - |
+| End HP | 1 / 90 | 7 / 90 |
+| Damage taken / healed | 317 / 318 | 401 / 408 |
+| Gold spent | 1363 | 911 |
+| Card rewards: picked / skipped | 15 / 7 | 12 / 9 |
+| Cards removed | 4 | 2 |
+| Deck size / relics | 34 / 19 | 30 / 15 |
+| Badges | C-c-c-Combo, Damage Leader, Elite Hunter, Ka-Ching!, Money Money, Flawless | Debuffer, Elite Hunter, Well Fed |
+
+<details>
+<summary><b>Chris's Fool</b>: 34 cards, 19 relics, floor by floor</summary>
+
+🗿 Ancient · ⚔️ enemy · 💀 elite · ❓ unknown · 🔥 rest site · 💰 shop · 🎁 treasure · 👑 boss
+
+| Floor | HP | Card | Effect | | Relic | Effect |
+| - | - | - | - | - | - | - |
+| start | | Ascender's Bane | starter cards | | Song Bow | starter relic |
+| 1 🗿 | 61/77 |  |  | | Dowsing Rod | Upon pickup, add 1 Dowsing to your Deck. |
+| 2 ⚔️ | 61/77 | Tune+ | Whenever you gain a Ki Melody, Upgrade X random cards in your Hand. | |  |  |
+| 3 ❓ | 53/77 | Ki Whip | Deal X damage. Next turn, gain energy. | |  |  |
+| 4 ❓ | 59/83 |  |  | |  |  |
+| 5 ❓ | 59/83 |  |  | |  |  |
+| 6 ⚔️ | 55/83 | Deep Stretch | Gain X Stretch. Draw X cards. | |  |  |
+| 7 🔥 | 55/83 |  |  | |  |  |
+| 8 💀 Phantasmal Gardener | 27/83 | Blot out the Sky | Add a random card that can Shoot into your Hand. It's free to play this turn. | | Shovel | You can now dig at Rest Sites to obtain a random Relic. |
+| 9 🎁 | 27/83 |  |  | | Kusarigama | Every time you play X Attacks in a single turn, deal X damage to a random enemy. |
+| 10 🔥 | 51/83 |  |  | |  |  |
+| 11 💀 Skulking Colony | 34/83 | Cho Barbs | Gain X Block. Gain X Thorns this turn. | | Razor Tooth | Every time you play an Attack or Skill, Upgrade it for the remainder of combat. |
+| 12 ⚔️ | 28/83 | Song Path | Whenever you gain a Cho Melody, gain X Block. | |  |  |
+| 13 ❓ | 28/83 | Abundance+ | Choose 1 of 3 Upgraded Powers to add into your Hand. It's free to play this turn. | |  |  |
+|  |  | Dingy Dagger | Deal X damage. Can be upgraded any number of times. | |  |  |
+| 14 ⚔️ | 24/83 | Cho Firm | Gain X Block. If you have an Arrow, gain Block an additional time. | |  |  |
+| 15 🔥 | 48/83 |  |  | |  |  |
+| 16 👑 Soul Fysh | 32/83 | Wah Cho Ki | Deal X damage. Gain X Block. Draw X cards. | |  |  |
+| 17 🗿 | 72/83 | Bow Smack | Deal X damage. If the enemy is Impaled, gain energy. | | Pandora's Box | Transform ALL Strikes and Defends. |
+|  |  | Coda | Deal X damage. Costs 2 less 1 energy for each Melody you have. | |  |  |
+|  |  | Encore | Gain energy. Draw X cards. You can only play X more cards this turn. | |  |  |
+|  |  | Honing | Arrows deal double damage. | |  |  |
+|  |  | Melodic Shot | Shoot an Arrow to deal X damage. Hits an additional time for each Melody you have. | |  |  |
+|  |  | Mourning Blow | Deal X damage. Transform this into Sadness and return it to your Hand. | |  |  |
+|  |  | Twin Shot | Shoot an Arrow to deal X damage twice. | |  |  |
+|  |  | Wah Symphony | Deal X damage to ALL enemies. Deals X additional damage for ALL your cards containing “Cho” or “Ki”. | |  |  |
+| 18 ⚔️ | 62/83 |  |  | |  |  |
+| 19 ❓ | 62/83 |  |  | |  |  |
+| 20 ❓ | 62/83 | Lullaby | When you gain every Melody, gain X Block. | |  |  |
+| 21 💰 | 62/83 | Cho Limbs | Gain X Block twice. Costs 2 less 1 energy if you have a Wah Melody or Ki Melody. | | Membership Card | X% discount on all products! |
+|  |  |  |  | | Game Piece | Whenever you play a Power, draw X cards. |
+| 22 ⚔️ | 59/83 |  |  | |  |  |
+| 23 💀 Decimillipede | 32/83 | Recall+ | If the enemy is Impaled, Dislodge. | | Oddly Smooth Stone | Start each combat with X Dexterity. |
+| 24 🎁 | 32/83 |  |  | | Bag of Preparation | At the start of each combat, draw X additional cards. |
+| 25 🔥 | 32/83 |  |  | |  |  |
+| 26 💀 Infested Prism | 16/83 | Cho Limbs | Gain X Block twice. Costs 2 less 1 energy if you have a Wah Melody or Ki Melody. | | Centennial Puzzle | The first time you lose HP each combat, draw X cards. |
+| 27 🔥 | 40/83 |  |  | |  |  |
+| 28 ⚔️ | 40/83 | Ki Hop+ | Deal X damage. If the enemy is Impaled, draw X cards. | |  |  |
+| 29 ⚔️ | 22/83 | Hidden Roots+ | At the start of your turn, gain X Stretch. | |  |  |
+| 30 🔥 | 22/83 |  |  | |  |  |
+| 31 👑 The Insatiable | 13/83 | Melodic Shot | Shoot an Arrow to deal X damage. Hits an additional time for each Melody you have. | |  |  |
+| 32 🗿 | 69/83 |  |  | | Signet Ring | Upon pickup, gain X Gold. |
+| 33 ⚔️ | 69/83 |  |  | |  |  |
+| 34 ❓ | 69/83 | Mad Science+ | XX | |  |  |
+| 35 ⚔️ | 50/83 | Wrest+ | If the enemy is Impaled, Dislodge and draw X cards. | |  |  |
+| 36 💰 | 50/83 | Cho Ki | Gain X Block. Regain any spent Stretch. | | Pendulum | Every X turns, draw X cards. |
+|  |  | Panache | Every time you play 5 cards in a single turn, deal X damage to ALL enemies. | | Art of War | If you do not play any Attacks during your turn, gain an additional energy next turn. |
+|  |  |  |  | | Bizarre Lamp | At the start of each combat, add a Joy and a Sadness into your Hand. |
+| 37 🔥 | 50/83 |  |  | |  |  |
+| 38 🎁 | 50/83 |  |  | | Tungsten Rod | Whenever you would lose HP, lose X less. |
+| 39 💀 Mecha Knight | 20/83 |  |  | | Red Mask | At the start of each combat, apply X Weak to ALL enemies. |
+| 40 🔥 | 44/83 |  |  | |  |  |
+| 41 ❓ | 44/83 |  |  | |  |  |
+| 42 💰 | 51/90 | Cho Ready | Gain X Block. Gain X Aim. | | Happy Flower | Every X turns, gain energy. |
+|  |  | Mimic | Gain Block equal to the Block on another player. | | Strawberry | Upon pickup, raise your Max HP by X. |
+|  |  | Violent Chord | Whenever you gain a Wah Melody, deal X damage to ALL enemies. | |  |  |
+| 43 ❓ | 51/90 | Decay | At the end of your turn, if this is in your Hand, take X damage. | |  |  |
+| 44 🔥 | 78/90 |  |  | |  |  |
+| 45 👑 Test Subject | 78/90 |  |  | |  |  |
+| 46 👑 Aeonglass | 1/90 |  |  | |  |  |
+
+</details>
+
+<details>
+<summary><b>Glenn's Regent</b>: 30 cards, 15 relics, floor by floor</summary>
+
+🗿 Ancient · ⚔️ enemy · 💀 elite · ❓ unknown · 🔥 rest site · 💰 shop · 🎁 treasure · 👑 boss
+
+| Floor | HP | Card | Effect | | Relic | Effect |
+| - | - | - | - | - | - | - |
+| start | | Ascender's Bane, Defend ×4, Strike ×3, Strike+ | starter cards | | Divine Right | starter relic |
+| 1 🗿 | 60/75 | Falling Star+ | Deal X damage. Apply X Weak. Apply X Vulnerable. | | Dowsing Rod | Upon pickup, add 1 Dowsing to your Deck. |
+|  |  | Venerate | Gain X. | |  |  |
+| 2 ⚔️ | 50/75 | Cloak of Stars | Gain X Block. | |  |  |
+| 3 ❓ | 50/75 | Crush Under+ | Deal X damage to ALL enemies. All enemies lose X Strength this turn. | |  |  |
+| 4 ❓ | 50/75 |  |  | |  |  |
+| 5 ❓ | 74/75 |  |  | |  |  |
+| 6 ⚔️ | 70/75 | Gamma Blast | Deal X damage. Apply X Weak. Apply X Vulnerable. | |  |  |
+| 7 🔥 | 70/75 |  |  | |  |  |
+| 8 💀 Phantasmal Gardener | 27/85 |  |  | | Pear | Upon pickup, raise your Max HP by X. |
+| 9 🎁 | 27/85 |  |  | | Potion Belt | Upon pickup, gain X potion slots. |
+| 10 🔥 | 52/85 |  |  | |  |  |
+| 11 💀 Skulking Colony | 35/85 | Shining Strike | Deal X damage. Gain X. Put this card on top of your Draw Pile. | | Festive Popper | At the start of each combat, deal X damage to ALL enemies. |
+| 12 ⚔️ | 32/85 | Black Hole | Whenever you spend or gain X, deal X damage to ALL enemies. | |  |  |
+| 13 ❓ | 32/85 | Abundance+ | Choose 1 of 3 Upgraded Powers to add into your Hand. It's free to play this turn. | |  |  |
+|  |  | Heirloom Hammer | Deal X damage. Choose a Colorless card in your Hand. Add a copy of that card into your Hand. | |  |  |
+| 14 ⚔️ | 28/85 | Glow | Gain X. Draw X cards. Next turn, draw X cards. | |  |  |
+| 15 🔥 | 53/85 |  |  | |  |  |
+| 16 👑 Soul Fysh | 8/85 | Seven Stars | Deal X damage to ALL enemies X times. | |  |  |
+| 17 🗿 | 69/85 | The Sealed Throne+ | Whenever you play a card, gain X. | | Dusty Tome | Upon pickup, obtain X. |
+| 18 ⚔️ | 52/85 | Glow | Gain X. Draw X cards. Next turn, draw X cards. | |  |  |
+| 19 ❓ | 52/85 |  |  | |  |  |
+| 20 ❓ | 52/85 |  |  | | Lucky Fysh | Whenever you add a card to your Deck, gain X Gold. |
+| 21 💰 | 52/85 | Child of the Stars | Whenever you spend X, gain X Block for each X spent. | | Oddly Smooth Stone | Start each combat with X Dexterity. |
+| 22 ⚔️ | 52/85 |  |  | |  |  |
+| 23 💀 Decimillipede | 13/85 | Patter | Gain X Block. Gain X Vigor. | | Ice Cream | Energy is now conserved between turns. |
+| 24 🎁 | 13/85 |  |  | | Amethyst Aubergine | Enemies drop X additional Gold. |
+| 25 🔥 | 38/85 |  |  | |  |  |
+| 26 💀 Infested Prism | 1/85 |  |  | | Whetstone | Upon pickup, Upgrade X random Attacks. |
+| 27 🔥 | 26/85 |  |  | |  |  |
+| 28 ⚔️ | 15/85 |  |  | |  |  |
+| 29 ⚔️ | 8/85 |  |  | |  |  |
+| 30 🔥 | 33/85 |  |  | |  |  |
+| 31 👑 The Insatiable | 1/85 | Dying Star | Deal X damage to ALL enemies. ALL enemies lose X Strength this turn. | |  |  |
+| 32 🗿 | 68/85 |  |  | | Delicate Frond | At the start of each combat, fill all empty potion slots with random Potions. |
+| 33 ⚔️ | 68/85 | Cloak of Stars | Gain X Block. | |  |  |
+| 34 ❓ | 68/85 | Mad Science | XX | |  |  |
+| 35 ⚔️ | 56/90 |  |  | |  |  |
+| 36 💰 | 56/90 | Child of the Stars+ | Whenever you spend X, gain X Block for each X spent. | | Beating Remnant | You cannot lose more than 20 HP in a single turn. |
+| 37 🔥 | 56/90 |  |  | |  |  |
+| 38 🎁 | 56/90 |  |  | | Reptile Trinket | Whenever you use a potion, gain X Strength this turn. |
+| 39 💀 Mecha Knight | 41/90 |  |  | | Lizard Tail | When your HP would be reduced to 0, heal to X% of your Max HP instead (works once). |
+| 40 🔥 | 41/90 |  |  | |  |  |
+| 41 ❓ | 41/90 |  |  | |  |  |
+| 42 💰 | 41/90 | Devastate | Deal X damage. | |  |  |
+| 43 ❓ | 41/90 | Decay | At the end of your turn, if this is in your Hand, take X damage. | |  |  |
+| 44 🔥 | 68/90 |  |  | |  |  |
+| 45 👑 Test Subject | 48/90 |  |  | |  |  |
+| 46 👑 Aeonglass | 7/90 |  |  | |  |  |
+
+</details>
+
+</details>
 
 <details>
 <summary><b>#17 · 2026-11-26 · Chris Fool + Glenn Fool · 2h16m · seed 29T7W3A27GNE</b></summary>
